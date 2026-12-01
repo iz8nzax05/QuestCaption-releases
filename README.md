@@ -1,6 +1,7 @@
-QuestCaption downloads
+# QuestCaption
 
-This repo exists only to host downloadable APK builds via GitHub Releases.
-The app source code lives in a separate private repository.
+Live speech and text captions straight into VRChat's chatbox over local WiFi — no PC, no cloud, fully on-device.
 
-Latest build: see the Releases tab on the right.
+**[Download the latest release](https://github.com/iz8nzax05/QuestCaption-releases/releases/latest)**
+
+Android only, for now.
