@@ -1,0 +1,16 @@
+Copyright (c) 2026 IZ. All rights reserved.
+
+This software (QuestCaption) is proprietary. The compiled application is
+made available for personal, non-commercial use and beta testing only.
+
+You may not:
+- redistribute or re-host the application or its installer,
+- sell or sublicense it,
+- reverse engineer, decompile, or disassemble it,
+- create derivative works based on it,
+
+without prior written permission from the copyright holder.
+
+No warranty is provided. The software is provided "as is", without
+warranty of any kind, and the author is not liable for any damages
+arising from its use.

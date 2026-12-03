@@ -7,3 +7,7 @@ Live speech and text captions straight into VRChat's chatbox over local WiFi —
 Android only, for now.
 
 For more info: [linktr.ee/IZinzaX](https://linktr.ee/IZinzaX)
+
+---
+
+Copyright (c) 2026 IZ. All rights reserved. See [LICENSE](LICENSE.txt) for terms of use.
