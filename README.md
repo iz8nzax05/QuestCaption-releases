@@ -6,6 +6,13 @@ Live speech and text captions straight into VRChat's chatbox over local WiFi —
 
 Android only, for now.
 
+## Beta feedback
+
+This is a beta — expect rough edges. Found a bug or have an idea?
+
+- [Open an issue](https://github.com/iz8nzax05/QuestCaption-releases/issues) on this repo
+- DM me on Discord: [IZ](https://discordapp.com/users/994638416874582097)
+
 For more info: [linktr.ee/IZinzaX](https://linktr.ee/IZinzaX)
 
 ---
