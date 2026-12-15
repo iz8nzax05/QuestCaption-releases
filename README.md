@@ -4,7 +4,7 @@ Live speech and text captions straight into VRChat's chatbox over local WiFi —
 
 **[Download the latest release](https://github.com/iz8nzax05/QuestCaption-releases/releases/latest)**
 
-Android only, for now.
+Android, and Windows (beta) for PCVR.
 
 ## Beta feedback
 
